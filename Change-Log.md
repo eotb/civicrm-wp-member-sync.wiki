@@ -12,7 +12,7 @@ The rules are applied differently than the original plugin in the following ways
 * In the original code, the expired role was applied to any status that didn't match the current rule. The new code applies the expired role only to matching statuses. If no default role is defined, it returns to the original logic, applying the expired role to any non-current statuses
 * If the membership status does not match the current or expired rules, the current and expired roles are removed and the default role is applied
 
-## Settings Page
+## Settings page
 On the settings page, a field was added allowing the administrator to set the default role to be applied.
 
 ## Add and Edit role pages
